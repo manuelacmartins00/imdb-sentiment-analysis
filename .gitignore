@@ -1,0 +1,23 @@
+# Data files (too large for git)
+*.csv
+*.tsv
+*.parquet
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.env
+*.egg-info/
+
+# Generated plots
+*.png
+*.jpg
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
